@@ -47,7 +47,7 @@ router.get('/', async (req, res) => {
       .sort(sortOptions)
       .skip(skip)
       .limit(parseInt(limit))
-      .select('title date location progress category images maxParticipants currentParticipants price duration difficulty status');
+      .select('title date location progress category images maxParticipants currentParticipants price duration difficulty status coordinates');
     
     const total = await EcoEvent.countDocuments(query);
 
